@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: traceguard-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/traceguard}
+    username: ${DB_USER:traceguard}
+    password: ${DB_PASSWORD:traceguard}
+  jpa:
+    open-in-view: false
+    hibernate:
+      # Flyway owns the schema; Hibernate only checks that entities match it
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${KEYCLOAK_ISSUER_URI:http://localhost:8080/realms/traceguard}
+
+# Keycloak already uses 8080
+server:
+  port: ${SERVER_PORT:8081}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
