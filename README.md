@@ -11,7 +11,7 @@ Built with Angular, Spring Boot (Kotlin), Keycloak and PostgreSQL.
 | Layer    | Technology                                                       |
 | -------- | ---------------------------------------------------------------- |
 | Frontend | Angular (standalone components, signals), SCSS, keycloak-angular |
-| Backend  | Spring Boot 3, Kotlin, Spring Security (OAuth2 Resource Server), JPA, Flyway, springdoc-openapi |
+| Backend  | Spring Boot 4, Kotlin, Spring Security (OAuth2 Resource Server), JPA, Flyway, springdoc-openapi |
 | Auth     | Keycloak (OIDC, Authorization Code + PKCE, realm roles)          |
 | Data     | PostgreSQL 16                                                    |
 | Infra    | Docker Compose                                                   |
